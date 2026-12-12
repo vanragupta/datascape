@@ -25,3 +25,6 @@ dist-ssr
 
 .env
 .env.local
+
+# Appwrite deployment archive
+functions/datascape-publisher/code.tar.gz
